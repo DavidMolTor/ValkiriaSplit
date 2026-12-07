@@ -9479,7 +9479,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Custom_Parts:DIODE-SOD-123-FLAT"
 			(at 62.23 160.02 0)
 			(hide yes)
 			(show_name no)
